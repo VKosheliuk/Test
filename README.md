@@ -1,4 +1,4 @@
-[200~
+
 # ClusterSupply
 
 **An open-source toolkit for software supply-chain metadata correlation and verification.**
@@ -103,4 +103,4 @@ The licensing terms have not yet been finalized. License information will be pro
 ---
 
 **ClusterSupply** — improving software supply-chain transparency through package identity resolution and verification.
-~
+
