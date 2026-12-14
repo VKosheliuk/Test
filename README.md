@@ -46,7 +46,7 @@ Detailed architectural information is available in the documentation.
 
 Project documentation and architectural diagrams:
 
-- [Problem Statement](docs/problem-statement.md)
+- [Problem Statement](doc/problem-statement.md)
 - [Technical Architecture](docs/technical-architecture.md)
 - [System Architecture Diagram](docs/figures/01-system-architecture.md)
 - [MPIR Workflow Diagram](docs/figures/02-mpir-workflow.md)
