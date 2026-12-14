@@ -12,7 +12,7 @@ The project proposes a Multi-Stage Package Identity Resolution (MPIR) mechanism 
 
 ClusterSupply also plans to integrate existing signature and provenance verification tools and provide a Kubernetes admission-control integration.
 
-![figure_1 - ClusterSupply Problem Statemnet](images/figure_1.jpg)
+![figure_1 - ClusterSupply Problem Statemnet](images/figure_1.png)
 
 ## Main objectives
 
